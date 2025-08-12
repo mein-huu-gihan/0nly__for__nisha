@@ -1,0 +1,14 @@
+.say.big {
+    font-size: 36px;
+    font-weight: bold;
+    color: #FFD700; /* Gold */
+    text-shadow: 2px 2px 4px #000;
+}
+
+.timeline {
+    font-size: 28px;
+    font-weight: 600;
+    color: #00FFFF; /* Cyan */
+    margin-top: 20px;
+    display: block;
+}
